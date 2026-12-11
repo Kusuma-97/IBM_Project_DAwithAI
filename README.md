@@ -1,6 +1,7 @@
 # ❤️ Heart Failure Prediction System
 
 A complete, end-to-end Machine Learning web application that predicts the risk of heart failure based on 11 clinical features. Built with **Streamlit** for the interactive UI and **Scikit-Learn** for the ML pipeline — all in a single cohesive `app.py` file.
+Deployed link: https://heart-failure-prediction-web.streamlit.app/
 
 ---
 
